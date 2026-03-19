@@ -1,4 +1,12 @@
-branch. You can do this by "merging" the main branch with the json branch.Switch back to the main branch: git checkout mainMerge branches by using this command: git merge <BRANCH_NAME>Replace <BRANCH_NAME> with the name of the branch you want to merge. In this case, it would be json. This command takes the cha  "reason_for_visit": "Routine check-up before next adventure",
+{
+  "patient": {
+    "name": "Bilbo Baggins",
+    "dob": "2890-09-22",
+    "mrn": "123456"
+  },
+  "allergies": "None",
+  "medications": "Herbal tea as needed for relaxation",
+  "reason_for_visit": "Routine check-up before next adventure",
   "vitals": {
     "blood_pressure": "118/76",
     "heart_rate": "68 bpm",
